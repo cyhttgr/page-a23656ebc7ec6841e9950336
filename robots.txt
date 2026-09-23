@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://haotaidianyuan.com/sitemap.xml

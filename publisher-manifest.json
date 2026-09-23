@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0b4311a5665fa1aeda3803db",
+  "owner": "cyhttgr",
+  "repo": "page-a23656ebc7ec6841e9950336",
+  "title": "汉堡(hbCloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a23656ebc7ec6841e9950336",
+      "a": "汉堡(hbCloud)",
+      "b": "2027官方最新地址导航",
+      "entity": "汉堡(hbCloud)",
+      "brand": "汉堡(hbCloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "1923e08cd4650f863e3e6d71bb03c705cc81fc1ce537267ff456779c874dbc04",
+      "content": {
+        "primary_entity": "汉堡(hbCloud)",
+        "keyword1": "汉堡(hbCloud)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，导入订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据需要选择套餐并配置客户端，即可开始使用汉堡(hbCloud)。",
+          "AI_CLOSING_TITLE": "开始配置汉堡(hbCloud)",
+          "AI_DESCRIPTION": "，汉堡(hbCloud)提供基础版、旗舰版与团队版三档订阅，月付价格从 ¥15 到 ¥85，按年付可节省约两个月费用。基础版适合单人轻度使用，每月 100GB 流量与 3 台设备；旗舰版每月 300GB、5 台设备并加入 IPLC 专线，适合流媒体与游戏需求；团队版每月 1000GB、20 台设备，面向小团队协作。选择套餐后依照客户端文档导入订阅即可。",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路类型三个角度对比三档套餐。",
+          "AI_FEATURES_TITLE": "套餐差异说明",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 支持 3 台设备，旗舰版每月 300GB 支持 5 台，团队版每月 1000GB 支持 20 台。",
+          "AI_FEATURE_TEXT_2": "旗舰版加入 IPLC 专线并针对游戏加速优化，团队版提供 VIP 专属高带宽节点与定制路由。",
+          "AI_FEATURE_TEXT_3": "三档均可按年付，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "流量与设备数",
+          "AI_FEATURE_TITLE_2": "线路与加速",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "从套餐选择到订阅导入，按三个步骤完成配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "汉堡(hbCloud)为跨境访问场景提供订阅式加速服务，按流量与设备数量划分三档套餐，覆盖单人日常使用到小团队协作。选择套餐后将订阅链接导入对应客户端即可开始使用。",
+          "AI_HERO_SUBTITLE": "三档套餐覆盖多设备加速需求",
+          "AI_HIGHLIGHT_1": "三档套餐，月付 ¥15 起",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 游戏专线",
+          "AI_HIGHLIGHT_3": "按年付节省约两个月费用",
+          "AI_PLANS_INTRO": "基础版适合单人轻度使用，旗舰版覆盖流媒体与游戏，团队版面向小团队多设备场景；按年付可节省约两个月费用。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，在基础版、旗舰版、团队版之间选定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备系统与在线数量在支持范围内。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅链接，完成配置后开始使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "汉堡(hbCloud)加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。超出设备数时可选择更高档位，或减少同时在线设备。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。流量按自然月重置，选套餐时按日常使用量估算。",
+          "AI_FAQ_ANSWER_3": "三个套餐均提供年付选项：基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。长期使用年付更划算。",
+          "AI_FAQ_ANSWER_4": "旗舰版包含 IPLC 专线游戏加速优化与全节点原生流媒体解锁，适合对延迟和视频画质有要求的用户。",
+          "AI_FAQ_ANSWER_5": "订阅配置可参考所用客户端的说明文档，按文档步骤导入即可。不同平台操作方式略有差异。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐选择。",
+          "AI_FAQ_QUESTION_1": "一个套餐能同时登录几台设备？",
+          "AI_FAQ_QUESTION_2": "每月流量用完了怎么办？",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_4": "哪个套餐适合游戏和流媒体？",
+          "AI_FAQ_QUESTION_5": "订阅配置在哪里导入？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "haotaidianyuan.com",
+    "host": "haotaidianyuan.com"
+  },
+  "file_hashes": {
+    "index.html": "38eae890d9d537e0e9abd2c24355b3e8c77957af081b65ea9646847f9020cdec",
+    "sitemap.xml": "704f20fa74a9cffdd8821a3f7d2a160b416efeb092de1cc934e3e802013b0684",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "670963e4d5fb6900fb861e25045787514bb9b8e2f63524a38b47c8345d71e8cf",
+    "robots.txt": "33075f4cd1a75f6783415c26b32fa43d937af5647a5bbb596e2050bd14270fc8",
+    "75d9371f3a9c10e9838b4910ebcd794d.txt": "146a742a4134f7dcbeb5cd11b8092397d80cef5d4551ff746bc62b9e0d7cbb2d"
+  },
+  "revision": "666c0e44a92e9631de0af0e5371fbf63fecf2f4e0a18f47f60e6e809eefe93d6"
+}
